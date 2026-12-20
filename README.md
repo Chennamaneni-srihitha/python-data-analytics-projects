@@ -47,7 +47,7 @@ Each folder contains:
 
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Chennamaneni-srihitha/python-data-analytics-projects.git
    cd python-data-analytics-projects
    ```
 2. Install the required packages:
